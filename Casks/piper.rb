@@ -1,9 +1,9 @@
 cask "piper" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.23"
-  sha256 arm:   "d710c84a52edc5a5947c408f25bf914cebbedb34a4172504a76698969108d9a9",
-         intel: "fa686332482683457065e5ae6a230fbde7e239ef43d0c64fa0371c6b3013cee8"
+  version "0.1.24"
+  sha256 arm:   "fda8d56f5e27573678af4e4907faabd182f428efd6158e6944ce589a178e01d9",
+         intel: "066af083845136e96f2b74727c9bc94e90d7916a3a3031d3c07cdb51653ea25e"
 
   url "https://github.com/Kamest/Piper/releases/download/desktop-v#{version}/Piper-#{version}-mac-#{arch}.dmg"
   name "Piper"
